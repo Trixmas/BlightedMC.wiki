@@ -1,5 +1,3 @@
-# Blighted Creatures
-
 Blighted Creatures are the **first custom hostile faction** most players will encounter during their journey on **BlightedSMP**. They represent corrupted variants of familiar mobs, twisted by an unknown blight that seeps into the world. Each eligible spawn has a **4% chance** to manifest as a Blighted Creature instead of its vanilla counterpart.
 
 Visually, Blighted Creatures are immediately recognizable: they wear **purple-dyed leather helmets and chestplates**, marking them as tainted entities rather than natural spawns. Compared to their vanilla equivalents, they are significantly more resilient, possessing **30 HP (15 hearts)**. There are **10 distinct Blighted entities** within this faction.
