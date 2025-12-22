@@ -4,7 +4,6 @@ Blighted Creatures are the **first custom hostile faction** most players will en
 
 Visually, Blighted Creatures are immediately recognizable: they wear **purple-dyed leather helmets and chestplates**, marking them as tainted entities rather than natural spawns. Compared to their vanilla equivalents, they are significantly more resilient, possessing **30 HP (15 hearts)**. There are **10 distinct Blighted entities** within this faction.
 
----
 
 ## Behavior
 
