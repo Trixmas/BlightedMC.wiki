@@ -18,7 +18,7 @@ When a Blighted Creature’s health drops below **50% (15 HP)**, it enters **Enr
 - A distinct **Dragon Growl** sound signals the transformation.
 
 ‎ 
-<img width="1333" height="575" alt="blighted" src="https://github.com/user-attachments/assets/983d9913-eae6-4e06-9399-59c3476cd4a6" />
+<img width="1000" height="500" alt="blighted" src="https://github.com/user-attachments/assets/983d9913-eae6-4e06-9399-59c3476cd4a6" />
 
 
 #### Combat Changes
@@ -26,7 +26,6 @@ When a Blighted Creature’s health drops below **50% (15 HP)**, it enters **Enr
 - Most gain **permanent Speed II**, alongside additional entity-specific buffs.
 - Some entities upgrade or change their weapons upon enraging.
 
----
 
 ## Entity Specifics
 
@@ -68,7 +67,6 @@ These gemstones are remnants of condensed blight energy and are used in advanced
 - **Blighted Zombie**: Potato, Carrot, Iron Ingot  
 - **Blighted Zombified Piglin**: Gold Ingot  
 
----
 
 ## Spawn Conditions
 
