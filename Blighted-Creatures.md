@@ -18,7 +18,7 @@ When a Blighted Creature’s health drops below **50% (15 HP)**, it enters **Enr
 - A distinct **Dragon Growl** sound signals the transformation.
 
 ‎ 
-<img width="1000" height="500" alt="blighted" src="https://github.com/user-attachments/assets/983d9913-eae6-4e06-9399-59c3476cd4a6" />
+<img width="900" height="400" alt="blighted" src="https://github.com/user-attachments/assets/983d9913-eae6-4e06-9399-59c3476cd4a6" />
 
 
 #### Combat Changes
