@@ -9,7 +9,7 @@
 Right-click a placed Forgotten Workbench to open it.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/forgotten_workbench.png" alt="Forgotten Workbench: input grid on the left, output on the right, and green recipe book beside it" width="380">
+<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/forgotten_workbench.png" alt="Forgotten Workbench: input grid on the left, output on the right, and green recipe book beside it" width="760">
 </p>
 
 - **Left grid:** place the ingredients here.
@@ -23,7 +23,7 @@ Click the output to craft once. **Shift-click** crafts as many times as the ingr
 Select an item in **Crafting Recipes** to see how to make it.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/workbench_recipe_preview.png" alt="Crafting preview: ingredient arrangement on the left, result on the right, and golden pickaxe below the workbench icon" width="380">
+<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/workbench_recipe_preview.png" alt="Crafting preview: ingredient arrangement on the left, result on the right, and golden pickaxe below the workbench icon" width="760">
 </p>
 
 The preview shows the **ingredient arrangement**, **quantities**, and **result**. Use it as a guide when filling the workbench. Custom ingredients can be selected to view their own recipes.

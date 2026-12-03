@@ -7,7 +7,7 @@
 ## Rituals Altar
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/rituals_altar.png" alt="Rituals Altar with offering slots on the left, invocation control on the right, and ritual browser below" width="360">
+<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/rituals_altar.png" alt="Rituals Altar with offering slots on the left, invocation control on the right, and ritual browser below" width="760">
 <br>
 <em>The Rituals Altar before an encounter is selected.</em>
 </p>

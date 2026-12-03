@@ -9,7 +9,7 @@
 Right-click a placed Blighted Forge to open it.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/blighted_forge.png" alt="Blighted Forge: ingredient display on the left, result on the right, anvil to forge, green recipe book, and fuel controls" width="380">
+<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/blighted_forge.png" alt="Blighted Forge: ingredient display on the left, result on the right, anvil to forge, green recipe book, and fuel controls" width="760">
 </p>
 
 - **Left grid:** displays the selected recipe's ingredients.
@@ -63,7 +63,7 @@ Each value below is the fuel added by consuming **one item**.
 A forge recipe preview shows the ingredients, result, and fuel cost. Its **anvil activates Hyperforge**.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/forge_recipe_preview.png" alt="Forge recipe preview showing ingredient quantities, the result, an anvil, and the fuel requirement" width="380">
+<img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/forge_recipe_preview.png" alt="Forge recipe preview showing ingredient quantities, the result, an anvil, and the fuel requirement" width="760">
 </p>
 
 **Hyperforge** lets you forge the item you need immediately from its recipe preview. It uses ingredients from your inventory and stored thermal fuel, skipping the normal forging animation.
