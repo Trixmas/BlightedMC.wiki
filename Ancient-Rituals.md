@@ -33,7 +33,7 @@ A summoning animation plays before the creature appears in front of the summoner
 Defeat the Ancient Creature before its countdown ends. A floating display above it shows the creature's name, summoner, remaining time, and current ability.
 
 - **Defeat:** killing the creature ends the encounter and awards its loot.
-- **Time runs out:** the creature collapses and disappears, ending the attempt.
+- **Time runs out:** the creature collapses and disappears, ending the attempt. The offerings and costs spent on invocation are not returned.
 
 ## Related
 

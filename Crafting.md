@@ -16,7 +16,7 @@ Right-click a placed Forgotten Workbench to open it.
 - **Output slot:** collect the result when the recipe is valid. A barrier means no recipe matches.
 - **Green book:** browse **Crafting Recipes**.
 
-Click the output to craft once. **Shift-click** crafts as many times as the ingredients allow. Unused ingredients return when the workbench closes.
+Click the output to craft once. **Shift-click** crafts as many times as the ingredients allow, placing the results in your inventory. Any overflow drops at your location. Unused ingredients return when the workbench closes.
 
 ## Recipe preview
 
@@ -36,7 +36,7 @@ The preview shows the **ingredient arrangement**, **quantities**, and **result**
 <img src="https://raw.githubusercontent.com/wiki/Trixmas/BlightedMC/images/quickcraft_recipe.png" alt="Quickcraft tooltip showing required ingredients and red indicators for missing quantities" width="760">
 </p>
 
-Hover to check the requirements: **green means available; red means missing**. Click Quickcraft when you have everything needed to craft the item.
+Hover to check the requirements: **green means available; red means missing**. Click Quickcraft when you have everything needed to craft the item. Quickcraft consumes the recipe’s normal ingredients.
 
 ## Related
 

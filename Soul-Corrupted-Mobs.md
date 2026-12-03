@@ -45,18 +45,18 @@ There are **twelve** Soul Corruption affixes. Each adds a different ability or a
 
 | Affix | Effect |
 | --- | --- |
-| **Bubble Shield** | Orbiting shields absorb incoming damage and recharge. |
-| **Burning** | Weapon hits ignite their target and leave damaging soul-fire patches. |
-| **Chains** | Successful hits tether a player and can link nearby players into a cluster. |
-| **Deflect** | Reflects eligible projectiles while its mirror is ready. |
-| **Freezing** | Successful hits apply slowness and build freezing on the target. |
-| **Gravity Pulse** | Charges a vortex that pulls nearby players inward. |
-| **Life Leech** | Heals the creature for a share of the health damage it deals. |
-| **Persistence** | Adds health and strong knockback resistance. |
-| **Soul Strike** | Marks a target; a later hit can detonate the mark for increased damage as it matures. |
-| **Soul Wave** | Charges and releases an expanding wave of soul energy. |
-| **Swiftness** | Gains stacking movement speed when damaged. |
-| **Zapping** | Builds up a lightning discharge that can chain to nearby players. |
+| **Bubble Shield** | Orbiting shields absorb damage before it reaches the creature’s health. They reform after breaking, giving it a renewable layer of protection. |
+| **Burning** | Weapon hits ignite their target and trigger extra magic damage. Lingering soul-fire patches continue damaging players within them. |
+| **Chains** | Weapon hits tether the target and nearby players, restricting movement and dragging groups into a tight cluster. |
+| **Deflect** | A ready mirror reflects eligible projectiles toward their shooter, turning a ranged hit against its attacker. |
+| **Freezing** | Hits apply Slowness and build freezing, reducing the target’s mobility. Higher tiers intensify both effects. |
+| **Gravity Pulse** | Charges a vortex that deals magic damage and forcibly pulls nearby players toward the creature. |
+| **Life Leech** | Weapon hits restore health based on the health damage dealt, recovering up to **45% of that damage at tier III**. |
+| **Persistence** | Adds **20–60% to base maximum health**, depending on tier, and grants full knockback resistance while fortified. |
+| **Soul Strike** | Brands the target with a mark that charges over time. A follow-up hit detonates it with a growing damage multiplier, reaching **4.5× hit damage at tier III** when fully charged. |
+| **Soul Wave** | Releases an expanding wave that deals magic damage and knocks struck players outward and upward. |
+| **Swiftness** | Taking damage builds stacking movement-speed bonuses, allowing the creature to accelerate sharply as it takes more hits. |
+| **Zapping** | Charged attacks release lightning that jumps to nearby players, spreading damage beyond the original target. |
 
 ## Rewards
 
